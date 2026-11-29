@@ -1,0 +1,131 @@
+# LeetCode 50 DSA
+
+A structured, concise collection of solutions and brief approaches for **50 curated LeetCode DSA problems**, organized by core pattern.
+
+## Progress
+
+**Solved:** `0 / 50` (Easy: `0 / 45` | Medium: `0 / 5`)
+
+| # | Topic | Progress |
+| :-: | :--- | :-: |
+| 01 | [Arrays](./01-arrays/) | `0 / 5` |
+| 02 | [Strings](./02-strings/) | `0 / 5` |
+| 03 | [Hashing](./03-hashing/) | `0 / 10` |
+| 04 | [Two Pointers](./04-two-pointers/) | `0 / 5` |
+| 05 | [Prefix Sum & Sliding Window](./05-prefix-sum-and-sliding-window/) | `0 / 5` |
+| 06 | [Stack](./06-stack/) | `0 / 5` |
+| 07 | [Binary Search](./07-binary-search/) | `0 / 5` |
+| 08 | [Linked List](./08-linked-list/) | `0 / 5` |
+| 09 | [Trees & Graphs (BFS/DFS)](./09-trees-and-graphs/) | `0 / 5` |
+
+## Repository Structure
+
+```text
+leetcode-50-dsa/
+├── README.md
+├── 01-arrays/
+│   ├── README.md
+│   └── 1480-running-sum-of-1d-array/   # Added as each problem is solved
+│       ├── solution.<ext>
+│       └── README.md                   # Brief approach & complexity
+├── 02-strings/
+├── ...
+└── 09-trees-and-graphs/
+```
+
+## Problem Checklist
+
+### 01. Arrays
+
+| # | Problem | Difficulty | Status | Solution | Approach |
+| :-: | :--- | :-: | :-: | :-: | :--- |
+| 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | Pending | — | — |
+| 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | Easy | Pending | — | — |
+| 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy | Pending | — | — |
+| 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | Pending | — | — |
+| 1295 | [Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/) | Easy | Pending | — | — |
+
+### 02. Strings
+
+| # | Problem | Difficulty | Status | Solution | Approach |
+| :-: | :--- | :-: | :-: | :-: | :--- |
+| 1768 | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | Easy | Pending | — | — |
+| 58 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Easy | Pending | — | — |
+| 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | Pending | — | — |
+| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Pending | — | — |
+| 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | Pending | — | — |
+
+### 03. Hashing
+
+| # | Problem | Difficulty | Status | Solution | Approach |
+| :-: | :--- | :-: | :-: | :-: | :--- |
+| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Pending | — | — |
+| 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Pending | — | — |
+| 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | Pending | — | — |
+| 383 | [Ransom Note](https://leetcode.com/problems/ransom-note/) | Easy | Pending | — | — |
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Pending | — | — |
+| 205 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | Easy | Pending | — | — |
+| 290 | [Word Pattern](https://leetcode.com/problems/word-pattern/) | Easy | Pending | — | — |
+| 349 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Easy | Pending | — | — |
+| 350 | [Intersection of Two Arrays II](https://leetcode.com/problems/intersection-of-two-arrays-ii/) | Easy | Pending | — | — |
+| 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Pending | — | — |
+
+### 04. Two Pointers
+
+| # | Problem | Difficulty | Status | Solution | Approach |
+| :-: | :--- | :-: | :-: | :-: | :--- |
+| 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Pending | — | — |
+| 27 | [Remove Element](https://leetcode.com/problems/remove-element/) | Easy | Pending | — | — |
+| 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | Pending | — | — |
+| 977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | Easy | Pending | — | — |
+| 167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | Pending | — | — |
+
+### 05. Prefix Sum & Sliding Window
+
+| # | Problem | Difficulty | Status | Solution | Approach |
+| :-: | :--- | :-: | :-: | :-: | :--- |
+| 1732 | [Find the Highest Altitude](https://leetcode.com/problems/find-the-highest-altitude/) | Easy | Pending | — | — |
+| 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Pending | — | — |
+| 303 | [Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | Easy | Pending | — | — |
+| 643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | Pending | — | — |
+| 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Pending | — | — |
+
+### 06. Stack
+
+| # | Problem | Difficulty | Status | Solution | Approach |
+| :-: | :--- | :-: | :-: | :-: | :--- |
+| 682 | [Baseball Game](https://leetcode.com/problems/baseball-game/) | Easy | Pending | — | — |
+| 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Pending | — | — |
+| 1047 | [Remove All Adjacent Duplicates In String](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/) | Easy | Pending | — | — |
+| 844 | [Backspace String Compare](https://leetcode.com/problems/backspace-string-compare/) | Easy | Pending | — | — |
+| 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | Pending | — | — |
+
+### 07. Binary Search
+
+| # | Problem | Difficulty | Status | Solution | Approach |
+| :-: | :--- | :-: | :-: | :-: | :--- |
+| 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | Pending | — | — |
+| 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | Pending | — | — |
+| 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | Pending | — | — |
+| 367 | [Valid Perfect Square](https://leetcode.com/problems/valid-perfect-square/) | Easy | Pending | — | — |
+| 34 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Medium | Pending | — | — |
+
+### 08. Linked List
+
+| # | Problem | Difficulty | Status | Solution | Approach |
+| :-: | :--- | :-: | :-: | :-: | :--- |
+| 876 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Easy | Pending | — | — |
+| 83 | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | Easy | Pending | — | — |
+| 206 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Easy | Pending | — | — |
+| 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | Pending | — | — |
+| 141 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | Easy | Pending | — | — |
+
+### 09. Trees & Graphs (BFS/DFS)
+
+| # | Problem | Difficulty | Status | Solution | Approach |
+| :-: | :--- | :-: | :-: | :-: | :--- |
+| 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | Pending | — | — |
+| 100 | [Same Tree](https://leetcode.com/problems/same-tree/) | Easy | Pending | — | — |
+| 226 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | Pending | — | — |
+| 733 | [Flood Fill](https://leetcode.com/problems/flood-fill/) | Easy | Pending | — | — |
+| 102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | Medium | Pending | — | — |

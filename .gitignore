@@ -1,0 +1,21 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# C/C++
+*.exe
+*.out
+*.o
+*.obj
+
+# Java
+*.class
+
+# Node
+node_modules/

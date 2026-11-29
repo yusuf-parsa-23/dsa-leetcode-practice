@@ -1,0 +1,11 @@
+# 07. Binary Search
+
+**Progress:** `0 / 5` | [← Back to Master List](../README.md)
+
+| # | Problem | Difficulty | Status | Solution | Complexity | Brief Approach |
+| :-: | :--- | :-: | :-: | :-: | :-: | :--- |
+| 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | Pending | — | — | — |
+| 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | Pending | — | — | — |
+| 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | Pending | — | — | — |
+| 367 | [Valid Perfect Square](https://leetcode.com/problems/valid-perfect-square/) | Easy | Pending | — | — | — |
+| 34 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Medium | Pending | — | — | — |
