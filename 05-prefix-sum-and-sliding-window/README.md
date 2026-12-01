@@ -1,6 +1,6 @@
 # 05. Prefix Sum & Sliding Window
 
-**Progress:** Core `0 / 5` | Extra `0` | [← Back to Master List](../README.md)
+**Progress:** Core `0 / 5` | Extra `1` | [← Back to Master List](../README.md)
 
 ## Core Problems
 
@@ -16,4 +16,4 @@
 
 | # | Problem | Difficulty | Solution | Complexity | Brief Approach |
 | :-: | :--- | :-: | :-: | :-: | :--- |
-| — | *No extra problems added yet* | — | — | — | — |
+| 239 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | Hard | [Python](./239-sliding-window-maximum/solution.py) | `O(n)` / `O(k)` | [Maintain monotonic decreasing deque of window indices](./239-sliding-window-maximum/README.md) |

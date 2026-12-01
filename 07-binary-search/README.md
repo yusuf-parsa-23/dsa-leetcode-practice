@@ -1,12 +1,12 @@
 # 07. Binary Search
 
-**Progress:** Core `0 / 5` | Extra `0` | [← Back to Master List](../README.md)
+**Progress:** Core `1 / 5` | Extra `0` | [← Back to Master List](../README.md)
 
 ## Core Problems
 
 | # | Problem | Difficulty | Status | Solution | Complexity | Brief Approach |
 | :-: | :--- | :-: | :-: | :-: | :-: | :--- |
-| 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | Pending | — | — | — |
+| 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | Solved | [Python](./704-binary-search/solution.py) | `O(log n)` / `O(1)` | [Iterative binary search halving `[start, end]`](./704-binary-search/README.md) |
 | 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | Pending | — | — | — |
 | 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | Pending | — | — | — |
 | 367 | [Valid Perfect Square](https://leetcode.com/problems/valid-perfect-square/) | Easy | Pending | — | — | — |

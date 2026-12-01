@@ -4,18 +4,18 @@ A structured, concise collection of solutions and brief approaches for LeetCode 
 
 ## Progress
 
-**Total Solved:** `2` (`Core 50: 1 / 50` | `Extra: 1`)
-**Core 50 Breakdown:** Easy `1 / 45` | Medium `0 / 5`
+**Total Solved:** `8` (`Core 50: 6 / 50` | `Extra: 2`)
+**Core 50 Breakdown:** Easy `6 / 45` | Medium `0 / 5`
 
 | # | Topic | Core 50 | Extra |
 | :-: | :--- | :-: | :-: |
-| 01 | [Arrays](./01-arrays/) | `1 / 5` | `0` |
+| 01 | [Arrays](./01-arrays/) | `5 / 5` | `0` |
 | 02 | [Strings](./02-strings/) | `0 / 5` | `0` |
 | 03 | [Hashing](./03-hashing/) | `0 / 10` | `0` |
 | 04 | [Two Pointers](./04-two-pointers/) | `0 / 5` | `0` |
-| 05 | [Prefix Sum & Sliding Window](./05-prefix-sum-and-sliding-window/) | `0 / 5` | `0` |
+| 05 | [Prefix Sum & Sliding Window](./05-prefix-sum-and-sliding-window/) | `0 / 5` | `1` |
 | 06 | [Stack](./06-stack/) | `0 / 5` | `0` |
-| 07 | [Binary Search](./07-binary-search/) | `0 / 5` | `0` |
+| 07 | [Binary Search](./07-binary-search/) | `1 / 5` | `0` |
 | 08 | [Linked List](./08-linked-list/) | `0 / 5` | `0` |
 | 09 | [Trees & Graphs (BFS/DFS)](./09-trees-and-graphs/) | `0 / 5` | `0` |
 | — | [Extra (Other Topics)](./extra/) | — | `1` |
@@ -45,10 +45,10 @@ dsa-leetcode-practice/
 
 | # | Problem | Difficulty | Status | Solution | Approach |
 | :-: | :--- | :-: | :-: | :-: | :--- |
-| 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | Pending | — | — |
-| 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | Easy | Pending | — | — |
-| 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy | Pending | — | — |
-| 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | Pending | — | — |
+| 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | Solved | [Python](./01-arrays/1480-running-sum-of-1d-array/solution.py) | [Prefix sum accumulation](./01-arrays/1480-running-sum-of-1d-array/README.md) |
+| 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | Easy | Solved | [Python](./01-arrays/1672-richest-customer-wealth/solution.py) | [Row-wise sum maximum](./01-arrays/1672-richest-customer-wealth/README.md) |
+| 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy | Solved | [Py 1](./01-arrays/1929-concatenation-of-array/solution_1.py) / [Py 2](./01-arrays/1929-concatenation-of-array/solution_2.py) | [List concat / manual copy](./01-arrays/1929-concatenation-of-array/README.md) |
+| 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | Solved | [Python](./01-arrays/485-max-consecutive-ones/solution.py) | [Single-pass streak counter](./01-arrays/485-max-consecutive-ones/README.md) |
 | 1295 | [Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/) | Easy | Solved | [Python](./01-arrays/1295-find-numbers-with-even-number-of-digits/solution.py) | [String digit-count check](./01-arrays/1295-find-numbers-with-even-number-of-digits/README.md) |
 
 ### 02. Strings
@@ -110,7 +110,7 @@ dsa-leetcode-practice/
 
 | # | Problem | Difficulty | Status | Solution | Approach |
 | :-: | :--- | :-: | :-: | :-: | :--- |
-| 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | Pending | — | — |
+| 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | Solved | [Python](./07-binary-search/704-binary-search/solution.py) | [Iterative binary search](./07-binary-search/704-binary-search/README.md) |
 | 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | Pending | — | — |
 | 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | Pending | — | — |
 | 367 | [Valid Perfect Square](https://leetcode.com/problems/valid-perfect-square/) | Easy | Pending | — | — |
@@ -143,3 +143,4 @@ Additional problems solved beyond the Core 50 roadmap (both within the 9 core to
 | # | Problem | Topic | Difficulty | Solution | Approach |
 | :-: | :--- | :--- | :-: | :-: | :--- |
 | 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Math | Medium | [Python](./extra/7-reverse-integer/solution.py) | [Digit-by-digit reversal with 32-bit overflow check](./extra/7-reverse-integer/README.md) |
+| 239 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | Sliding Window | Hard | [Python](./05-prefix-sum-and-sliding-window/239-sliding-window-maximum/solution.py) | [Monotonic decreasing deque of indices](./05-prefix-sum-and-sliding-window/239-sliding-window-maximum/README.md) |
