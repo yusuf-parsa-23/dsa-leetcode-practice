@@ -4,12 +4,12 @@ A structured, concise collection of solutions and brief approaches for LeetCode 
 
 ## Progress
 
-**Total Solved:** `0` (`Core 50: 0 / 50` | `Extra: 0`)
-**Core 50 Breakdown:** Easy `0 / 45` | Medium `0 / 5`
+**Total Solved:** `2` (`Core 50: 1 / 50` | `Extra: 1`)
+**Core 50 Breakdown:** Easy `1 / 45` | Medium `0 / 5`
 
 | # | Topic | Core 50 | Extra |
 | :-: | :--- | :-: | :-: |
-| 01 | [Arrays](./01-arrays/) | `0 / 5` | `0` |
+| 01 | [Arrays](./01-arrays/) | `1 / 5` | `0` |
 | 02 | [Strings](./02-strings/) | `0 / 5` | `0` |
 | 03 | [Hashing](./03-hashing/) | `0 / 10` | `0` |
 | 04 | [Two Pointers](./04-two-pointers/) | `0 / 5` | `0` |
@@ -18,7 +18,7 @@ A structured, concise collection of solutions and brief approaches for LeetCode 
 | 07 | [Binary Search](./07-binary-search/) | `0 / 5` | `0` |
 | 08 | [Linked List](./08-linked-list/) | `0 / 5` | `0` |
 | 09 | [Trees & Graphs (BFS/DFS)](./09-trees-and-graphs/) | `0 / 5` | `0` |
-| — | [Extra (Other Topics)](./extra/) | — | `0` |
+| — | [Extra (Other Topics)](./extra/) | — | `1` |
 
 ## Repository Structure
 
@@ -49,7 +49,7 @@ dsa-leetcode-practice/
 | 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | Easy | Pending | — | — |
 | 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy | Pending | — | — |
 | 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | Pending | — | — |
-| 1295 | [Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/) | Easy | Pending | — | — |
+| 1295 | [Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/) | Easy | Solved | [Python](./01-arrays/1295-find-numbers-with-even-number-of-digits/solution.py) | [String digit-count check](./01-arrays/1295-find-numbers-with-even-number-of-digits/README.md) |
 
 ### 02. Strings
 
@@ -142,4 +142,4 @@ Additional problems solved beyond the Core 50 roadmap (both within the 9 core to
 
 | # | Problem | Topic | Difficulty | Solution | Approach |
 | :-: | :--- | :--- | :-: | :-: | :--- |
-| — | *No extra problems added yet* | — | — | — | — |
+| 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Math | Medium | [Python](./extra/7-reverse-integer/solution.py) | [Digit-by-digit reversal with 32-bit overflow check](./extra/7-reverse-integer/README.md) |

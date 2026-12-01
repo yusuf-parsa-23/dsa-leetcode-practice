@@ -1,6 +1,6 @@
 # Extra Problems (Other Topics)
 
-**Solved:** `0` | [← Back to Master List](../README.md)
+**Solved:** `1` | [← Back to Master List](../README.md)
 
 Extra LeetCode problems that fall outside the 9 core topic folders (for example: Dynamic Programming, Heaps / Priority Queue, Backtracking, Greedy, Bit Manipulation, Math, or Design).
 
@@ -8,4 +8,4 @@ Extra LeetCode problems that fall outside the 9 core topic folders (for example:
 
 | # | Problem | Topic | Difficulty | Solution | Complexity | Brief Approach |
 | :-: | :--- | :--- | :-: | :-: | :-: | :--- |
-| — | *No extra problems added yet* | — | — | — | — | — |
+| 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Math | Medium | [Python](./7-reverse-integer/solution.py) | `O(log \|x\|)` / `O(1)` | [Reverse digits with pre-overflow bound check](./7-reverse-integer/README.md) |
