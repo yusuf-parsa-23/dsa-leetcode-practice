@@ -1,6 +1,8 @@
 # 05. Prefix Sum & Sliding Window
 
-**Progress:** `0 / 5` | [← Back to Master List](../README.md)
+**Progress:** Core `0 / 5` | Extra `0` | [← Back to Master List](../README.md)
+
+## Core Problems
 
 | # | Problem | Difficulty | Status | Solution | Complexity | Brief Approach |
 | :-: | :--- | :-: | :-: | :-: | :-: | :--- |
@@ -9,3 +11,9 @@
 | 303 | [Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | Easy | Pending | — | — | — |
 | 643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | Pending | — | — | — |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Pending | — | — | — |
+
+## Extra Problems
+
+| # | Problem | Difficulty | Solution | Complexity | Brief Approach |
+| :-: | :--- | :-: | :-: | :-: | :--- |
+| — | *No extra problems added yet* | — | — | — | — |

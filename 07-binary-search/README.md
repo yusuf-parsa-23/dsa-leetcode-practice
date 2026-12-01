@@ -1,6 +1,8 @@
 # 07. Binary Search
 
-**Progress:** `0 / 5` | [← Back to Master List](../README.md)
+**Progress:** Core `0 / 5` | Extra `0` | [← Back to Master List](../README.md)
+
+## Core Problems
 
 | # | Problem | Difficulty | Status | Solution | Complexity | Brief Approach |
 | :-: | :--- | :-: | :-: | :-: | :-: | :--- |
@@ -9,3 +11,9 @@
 | 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | Pending | — | — | — |
 | 367 | [Valid Perfect Square](https://leetcode.com/problems/valid-perfect-square/) | Easy | Pending | — | — | — |
 | 34 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Medium | Pending | — | — | — |
+
+## Extra Problems
+
+| # | Problem | Difficulty | Solution | Complexity | Brief Approach |
+| :-: | :--- | :-: | :-: | :-: | :--- |
+| — | *No extra problems added yet* | — | — | — | — |

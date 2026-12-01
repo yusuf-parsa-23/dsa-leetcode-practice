@@ -1,39 +1,45 @@
-# LeetCode 50 DSA
+# DSA LeetCode Practice
 
-A structured, concise collection of solutions and brief approaches for **50 curated LeetCode DSA problems**, organized by core pattern.
+A structured, concise collection of solutions and brief approaches for LeetCode DSA problems — built around a **Core 50** curated roadmap plus **Extra** practice problems, organized by pattern.
 
 ## Progress
 
-**Solved:** `0 / 50` (Easy: `0 / 45` | Medium: `0 / 5`)
+**Total Solved:** `0` (`Core 50: 0 / 50` | `Extra: 0`)
+**Core 50 Breakdown:** Easy `0 / 45` | Medium `0 / 5`
 
-| # | Topic | Progress |
-| :-: | :--- | :-: |
-| 01 | [Arrays](./01-arrays/) | `0 / 5` |
-| 02 | [Strings](./02-strings/) | `0 / 5` |
-| 03 | [Hashing](./03-hashing/) | `0 / 10` |
-| 04 | [Two Pointers](./04-two-pointers/) | `0 / 5` |
-| 05 | [Prefix Sum & Sliding Window](./05-prefix-sum-and-sliding-window/) | `0 / 5` |
-| 06 | [Stack](./06-stack/) | `0 / 5` |
-| 07 | [Binary Search](./07-binary-search/) | `0 / 5` |
-| 08 | [Linked List](./08-linked-list/) | `0 / 5` |
-| 09 | [Trees & Graphs (BFS/DFS)](./09-trees-and-graphs/) | `0 / 5` |
+| # | Topic | Core 50 | Extra |
+| :-: | :--- | :-: | :-: |
+| 01 | [Arrays](./01-arrays/) | `0 / 5` | `0` |
+| 02 | [Strings](./02-strings/) | `0 / 5` | `0` |
+| 03 | [Hashing](./03-hashing/) | `0 / 10` | `0` |
+| 04 | [Two Pointers](./04-two-pointers/) | `0 / 5` | `0` |
+| 05 | [Prefix Sum & Sliding Window](./05-prefix-sum-and-sliding-window/) | `0 / 5` | `0` |
+| 06 | [Stack](./06-stack/) | `0 / 5` | `0` |
+| 07 | [Binary Search](./07-binary-search/) | `0 / 5` | `0` |
+| 08 | [Linked List](./08-linked-list/) | `0 / 5` | `0` |
+| 09 | [Trees & Graphs (BFS/DFS)](./09-trees-and-graphs/) | `0 / 5` | `0` |
+| — | [Extra (Other Topics)](./extra/) | — | `0` |
 
 ## Repository Structure
 
 ```text
-leetcode-50-dsa/
+dsa-leetcode-practice/
 ├── README.md
 ├── 01-arrays/
 │   ├── README.md
-│   └── 1480-running-sum-of-1d-array/   # Added as each problem is solved
+│   └── 1480-running-sum-of-1d-array/   # Core 50 & extra topic problems live here
 │       ├── solution.<ext>
 │       └── README.md                   # Brief approach & complexity
 ├── 02-strings/
 ├── ...
-└── 09-trees-and-graphs/
+├── 09-trees-and-graphs/
+└── extra/                              # Extra problems outside the 9 core topics
+    └── README.md                       # (e.g. DP, Heaps, Backtracking, Greedy, Math)
 ```
 
-## Problem Checklist
+> **Adding extra problems:** If a problem fits one of the 9 core topics, place its `<id>-<slug>/` folder inside that topic directory and list it under **Extra Problems** in both that topic's `README.md` and the table at the bottom of this file. For other topics, place it inside [`extra/`](./extra/).
+
+## Core 50 Problem Checklist
 
 ### 01. Arrays
 
@@ -129,3 +135,11 @@ leetcode-50-dsa/
 | 226 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | Pending | — | — |
 | 733 | [Flood Fill](https://leetcode.com/problems/flood-fill/) | Easy | Pending | — | — |
 | 102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | Medium | Pending | — | — |
+
+## Extra Problems
+
+Additional problems solved beyond the Core 50 roadmap (both within the 9 core topics and in [`extra/`](./extra/)).
+
+| # | Problem | Topic | Difficulty | Solution | Approach |
+| :-: | :--- | :--- | :-: | :-: | :--- |
+| — | *No extra problems added yet* | — | — | — | — |

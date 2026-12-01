@@ -1,6 +1,8 @@
 # 02. Strings
 
-**Progress:** `0 / 5` | [← Back to Master List](../README.md)
+**Progress:** Core `0 / 5` | Extra `0` | [← Back to Master List](../README.md)
+
+## Core Problems
 
 | # | Problem | Difficulty | Status | Solution | Complexity | Brief Approach |
 | :-: | :--- | :-: | :-: | :-: | :-: | :--- |
@@ -9,3 +11,9 @@
 | 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | Pending | — | — | — |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Pending | — | — | — |
 | 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | Pending | — | — | — |
+
+## Extra Problems
+
+| # | Problem | Difficulty | Solution | Complexity | Brief Approach |
+| :-: | :--- | :-: | :-: | :-: | :--- |
+| — | *No extra problems added yet* | — | — | — | — |

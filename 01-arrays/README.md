@@ -1,6 +1,8 @@
 # 01. Arrays
 
-**Progress:** `0 / 5` | [← Back to Master List](../README.md)
+**Progress:** Core `0 / 5` | Extra `0` | [← Back to Master List](../README.md)
+
+## Core Problems
 
 | # | Problem | Difficulty | Status | Solution | Complexity | Brief Approach |
 | :-: | :--- | :-: | :-: | :-: | :-: | :--- |
@@ -9,3 +11,9 @@
 | 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy | Pending | — | — | — |
 | 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | Pending | — | — | — |
 | 1295 | [Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/) | Easy | Pending | — | — | — |
+
+## Extra Problems
+
+| # | Problem | Difficulty | Solution | Complexity | Brief Approach |
+| :-: | :--- | :-: | :-: | :-: | :--- |
+| — | *No extra problems added yet* | — | — | — | — |

@@ -1,6 +1,8 @@
 # 03. Hashing
 
-**Progress:** `0 / 10` | [← Back to Master List](../README.md)
+**Progress:** Core `0 / 10` | Extra `0` | [← Back to Master List](../README.md)
+
+## Core Problems
 
 | # | Problem | Difficulty | Status | Solution | Complexity | Brief Approach |
 | :-: | :--- | :-: | :-: | :-: | :-: | :--- |
@@ -14,3 +16,9 @@
 | 349 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Easy | Pending | — | — | — |
 | 350 | [Intersection of Two Arrays II](https://leetcode.com/problems/intersection-of-two-arrays-ii/) | Easy | Pending | — | — | — |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Pending | — | — | — |
+
+## Extra Problems
+
+| # | Problem | Difficulty | Solution | Complexity | Brief Approach |
+| :-: | :--- | :-: | :-: | :-: | :--- |
+| — | *No extra problems added yet* | — | — | — | — |
