@@ -4,16 +4,16 @@ A structured, concise collection of solutions and brief approaches for LeetCode 
 
 ## Progress
 
-**Total Solved:** `8` (`Core 50: 6 / 50` | `Extra: 2`)
-**Core 50 Breakdown:** Easy `6 / 45` | Medium `0 / 5`
+**Total Solved:** `15` (`Core 50: 11 / 50` | `Extra: 4`)
+**Core 50 Breakdown:** Easy `11 / 45` | Medium `0 / 5`
 
 | # | Topic | Core 50 | Extra |
 | :-: | :--- | :-: | :-: |
 | 01 | [Arrays](./01-arrays/) | `5 / 5` | `0` |
-| 02 | [Strings](./02-strings/) | `0 / 5` | `0` |
-| 03 | [Hashing](./03-hashing/) | `0 / 10` | `0` |
-| 04 | [Two Pointers](./04-two-pointers/) | `0 / 5` | `0` |
-| 05 | [Prefix Sum & Sliding Window](./05-prefix-sum-and-sliding-window/) | `0 / 5` | `1` |
+| 02 | [Strings](./02-strings/) | `4 / 5` | `0` |
+| 03 | [Hashing](./03-hashing/) | `1 / 10` | `0` |
+| 04 | [Two Pointers](./04-two-pointers/) | `0 / 5` | `1` |
+| 05 | [Prefix Sum & Sliding Window](./05-prefix-sum-and-sliding-window/) | `0 / 5` | `2` |
 | 06 | [Stack](./06-stack/) | `0 / 5` | `0` |
 | 07 | [Binary Search](./07-binary-search/) | `1 / 5` | `0` |
 | 08 | [Linked List](./08-linked-list/) | `0 / 5` | `0` |
@@ -55,10 +55,10 @@ dsa-leetcode-practice/
 
 | # | Problem | Difficulty | Status | Solution | Approach |
 | :-: | :--- | :-: | :-: | :-: | :--- |
-| 1768 | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | Easy | Pending | — | — |
-| 58 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Easy | Pending | — | — |
-| 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | Pending | — | — |
-| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Pending | — | — |
+| 1768 | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | Easy | Solved | [Python](./02-strings/1768-merge-strings-alternately/solution.py) | [Index-wise alternating merge](./02-strings/1768-merge-strings-alternately/README.md) |
+| 58 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Easy | Solved | [Python](./02-strings/58-length-of-last-word/solution.py) | [Strip and right-split last token](./02-strings/58-length-of-last-word/README.md) |
+| 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | Solved | [Python](./02-strings/14-longest-common-prefix/solution.py) | [Vertical character scanning](./02-strings/14-longest-common-prefix/README.md) |
+| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Solved | [Python](./02-strings/125-valid-palindrome/solution.py) | [Two pointers skipping non-alphanumerics](./02-strings/125-valid-palindrome/README.md) |
 | 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | Pending | — | — |
 
 ### 03. Hashing
@@ -69,7 +69,7 @@ dsa-leetcode-practice/
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Pending | — | — |
 | 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | Pending | — | — |
 | 383 | [Ransom Note](https://leetcode.com/problems/ransom-note/) | Easy | Pending | — | — |
-| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Pending | — | — |
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Solved | [Python](./03-hashing/1-two-sum/solution.py) | [One-pass complement hash map](./03-hashing/1-two-sum/README.md) |
 | 205 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | Easy | Pending | — | — |
 | 290 | [Word Pattern](https://leetcode.com/problems/word-pattern/) | Easy | Pending | — | — |
 | 349 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Easy | Pending | — | — |
@@ -144,3 +144,5 @@ Additional problems solved beyond the Core 50 roadmap (both within the 9 core to
 | :-: | :--- | :--- | :-: | :-: | :--- |
 | 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Math | Medium | [Python](./extra/7-reverse-integer/solution.py) | [Digit-by-digit reversal with 32-bit overflow check](./extra/7-reverse-integer/README.md) |
 | 239 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | Sliding Window | Hard | [Python](./05-prefix-sum-and-sliding-window/239-sliding-window-maximum/solution.py) | [Monotonic decreasing deque of indices](./05-prefix-sum-and-sliding-window/239-sliding-window-maximum/README.md) |
+| 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Two Pointers | Hard | [Python](./04-two-pointers/42-trapping-rain-water/solution.py) | [Two pointers tracking running left/right max](./04-two-pointers/42-trapping-rain-water/README.md) |
+| 76 | [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) | Sliding Window | Hard | [Python](./05-prefix-sum-and-sliding-window/76-minimum-window-substring/solution.py) | [Sliding window with frequency counts (`have == need`)](./05-prefix-sum-and-sliding-window/76-minimum-window-substring/README.md) |

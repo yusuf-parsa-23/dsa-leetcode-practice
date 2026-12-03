@@ -1,6 +1,6 @@
 # 04. Two Pointers
 
-**Progress:** Core `0 / 5` | Extra `0` | [← Back to Master List](../README.md)
+**Progress:** Core `0 / 5` | Extra `1` | [← Back to Master List](../README.md)
 
 ## Core Problems
 
@@ -16,4 +16,4 @@
 
 | # | Problem | Difficulty | Solution | Complexity | Brief Approach |
 | :-: | :--- | :-: | :-: | :-: | :--- |
-| — | *No extra problems added yet* | — | — | — | — |
+| 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | [Python](./42-trapping-rain-water/solution.py) | `O(n)` / `O(1)` | [Two pointers updating `leftMax`/`rightMax` boundaries](./42-trapping-rain-water/README.md) |
